@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ryan's Caffe - Carivon Caffe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <header class="hero">
+        <nav>
+            <div class="logo">Carivon Caffe</div>
+            <button class="hamburger" onclick="toggleMenu()">&#9776;</button>
+            <ul id="nav-menu">
+                <li><a href="#">Beranda</a></li>
+                <li><a href="#about">Tentang Kami</a></li>
+                <li><a href="#services">Layanan</a></li>
+                <li><a href="#gallery">Galeri</a></li>
+                <li><a href="#news">Berita</a></li>
+
+                <li><a href="#contact">Kontak</a></li>
+                <li><a href="#testimonials-section" class="testimoni">testimoni</a></li>
+
+
+            </ul>
+        </nav>
+        <div class="hero-text">
+            <h1>Carivon Caffe</h1>
+            <a href="#menu" class="btn-explore">Jelajahi Menu</a>
+        </div>
+        
+        <div class="hero-video-container">
+            <video autoplay muted loop playsinline class="hero-main-video">
+                <source src="1.mp4" type="video/mp4">
+                Browser tidak mendukung video.
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+    </header>
+
+    <section id="menu" class="menu-section">
+        <h2>Menu</h2>
+        <p class="promo-text">Imlek Penuh Berkah untuk Seluruh Keluarga</p>
+        
+        <div class="menu-title"><h3>Menu Utama</h3></div>
+        
+        <div class="menu-grid-container">
+            <div class="menu-grid">
+                <div class="menu-card" onclick="openModal('Ice Americano', 'americano.jpg', 'Kopi hitam dingin yang menyegarkan.', 20000)">
+                    <img src="matcha milkshake vanila ice cream milk.png" alt="matcha milkshake vanila ice cream milk">
+                    <h4>matcha milkshake vanila ice cream milk</h4>
+                    <p class="price">Rp 20.000 <del>Rp 30.000</del></p>
+                </div>
+
+                <div class="menu-card" onclick="openModal('Cappuccino', 'cappucino.jpg', 'Minuman cappuccino dengan latte art yang indah.', 20000)">
+                    <img src="aren latte.png" alt="aren latte">
+                    <h4>aren latte</h4>
+                    <p class="price">Rp 20.000 <del>Rp 35.000</del></p>
+                </div>
+            </div>
+        </div>
+        
+        <a href="full-menu.html" class="btn-more-menu">
+            <i class="fas fa-coffee"></i> Menu Selengkapnya
+        </a>
+    </section>
+
+    <!-- Modal untuk Detail Menu -->
+    <div id="menuModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <img id="modalImage" src="" alt="" class="modal-image">
+            <h3 id="modalTitle"></h3>
+            <p id="modalDescription"></p>
+            <p class="modal-price">Harga: <span id="modalPrice"></span></p>
+        </div>
+    </div>
+
+    <section id="about" class="about-section">
+        <div class="about-content">
+            <img src="8.png" alt="latte">
+            <div class="about-text">
+                <h2>Tentang Carivon Caffe</h2>
+                <p>Ryan's Caffe adalah tempat yang sempurna untuk menikmati kopi berkualitas tinggi dalam suasana yang nyaman dan modern. Kami menggunakan biji kopi pilihan dari berbagai daerah di Indonesia, diseduh oleh barista profesional untuk memberikan pengalaman kopi yang tak terlupakan.</p>
+                <p>Dengan WiFi gratis, area kerja yang nyaman, dan suasana yang tenang, Ryan's Caffe cocok untuk bekerja, belajar, atau sekadar bersantai bersama teman dan keluarga.</p>
+                <a href="#menu" class="btn">Lihat Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <div class="service-content">
+            <video autoplay muted loop playsinline class="service-video">
+                <source src="11.mp4" type="video/mp4">
+                Browser tidak mendukung video.
+            </video>
+            <div class="service-text">
+                <h2>Layanan Kami</h2>
+                <p>Kami menawarkan layanan kenyamanan, Wi-Fi, serta program diskon menarik untuk pelanggan setia.</p>
+                <button onclick="openServicesModal()" class="btn-dark">Detail Layanan</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal untuk Detail Layanan -->
+    <div id="servicesModal" class="modal">
+        <div class="modal-content modal-large">
+            <span class="close-btn" onclick="closeServicesModal()">&times;</span>
+            <h2>Layanan Kami yang Luar Biasa</h2>
+            
+            <div class="services-detail">
+                <div class="service-item">
+                    <h3>📶 WiFi Gratis & Area Kerja</h3>
+                    <p>Ryan's Caffe menyediakan WiFi gratis dengan koneksi stabil serta area duduk yang nyaman. Cocok untuk pelajar, mahasiswa, maupun pekerja yang ingin belajar, bekerja, atau sekadar bersantai. Kami juga menyediakan colokan listrik untuk kebutuhan perangkat Anda.</p>
+                </div>
+                <div class="service-item">
+                    <h3>🎂 Layanan Katering & Acara</h3>
+                    <p>Kami melayani pesanan untuk acara spesial, ulang tahun, atau gathering. Hubungi kami untuk informasi lebih lanjut tentang paket catering dan reservasi ruangan.</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <section id="gallery" class="gallery-section">
+        <h2>Galeri</h2>
+        <div class="gallery-slider">
+            <div class="slider-container">
+                <img src="interior1.jpg" alt="Interior 1" class="slide active">
+                <img src="interior2.jpg" alt="Interior 2" class="slide">
+            </div>
+            <button class="prev-btn" onclick="prevSlide()">&#10094;</button>
+            <button class="next-btn" onclick="nextSlide()">&#10095;</button>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="testimonials-section">
+        <h2 style="color: var(--primary); font-size: 2.5rem; margin-bottom: 3rem;">Apa Kata Pelanggan Kami</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Kopi terbaik yang pernah saya coba! Suasana nyaman dan pelayanan ramah. Pasti jadi langganan!"</p>
+                <div style="margin-top: 1rem;">
+                    <img src="grab.png" alt="Grab" class="logo-img">
+                    <span class="testimonial-author">Sarah K. via Grab</span>
+                </div>
+
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Latte art-nya juara! WiFi kenceng, cocok buat kerja sambil ngopi. Recommended banget!"</p>
+                <div style="margin-top: 1rem;">
+                    <img src="shoope.png" alt="Shopee" class="logo-img">
+                    <span class="testimonial-author">Budi A. via ShopeeFood</span>
+                </div>
+
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Tempatnya cozy, kopinya premium, harganya worth it. Favorit baru di Tangerang!"</p>
+                <div style="margin-top: 1rem;">
+                    <img src="maxim.png" alt="maxim" class="logo-img">
+                    <span class="testimonial-author">gojo. via maxim</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="news-section">
+        <h2 style="color: var(--primary); font-size: 2.5rem; margin-bottom: 3rem;">Berita Terbaru</h2>
+        <p class="promo-text">Silahkan klik beritanya untuk Ikuti perkembangan terbaru dari Carivon Caffe</p>
+        <div class="news-grid">
+            <a href="news1.html" class="news-card" target="_blank">
+                <img src="idx.png" alt="IPO">
+                <div class="news-card-content">
+                    <div class="news-date">15 Jan 2025</div>
+                    <h4>Carivon Caffe Bersiap IPO di BEI</h4>
+                    <p>Perusahaan kopi premium ini berencana ekspansi nasional melalui bursa saham...</p>
+                </div>
+            </a>
+            <a href="news2.html" class="news-card" target="_blank">
+                <img src="jabodetabek.png" alt="Cabang Baru">
+                <div class="news-card-content">
+                    <div class="news-date">20 Jan 2025</div>
+                    <h4>5 Cabang Baru Dibuka di Jabodetabek</h4>
+                    <p>Drive-thru dan co-working space kini tersedia di lokasi strategis...</p>
+                </div>
+            </a>
+            <a href="news3.html" class="news-card" target="_blank">
+                <img src="valentine.png" alt="Diskon">
+                <div class="news-card-content">
+                    <div class="news-date">14 Feb 2025</div>
+                    <h4>Diskon 50% Hari Valentine Semua Cabang!</h4>
+                    <p>Couple set spesial dan promo buy 1 get 1 untuk pelanggan setia...</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Hubungi Kami Untuk Reservasi</h2>
+                <p>Telepon: 085-123-4567 | Email: @caferyan</p>
+                <p>Jl. Contoh Kopi No. 123, Kota Tangerang.</p>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <label for="name">Nama</label>
+                <input type="text" id="name" required>
+                <div id="nameError" class="error-message"></div>
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+                <div id="emailError" class="error-message"></div>
+                <label for="phone">Telepon</label>
+                <input type="tel" id="phone" required>
+                <div id="phoneError" class="error-message"></div>
+                <label for="date">Tanggal Reservasi</label>
+                <input type="date" id="date" required>
+                <div id="dateError" class="error-message"></div>
+                <label for="time">Waktu Reservasi</label>
+                <input type="time" id="time" required>
+                <div id="timeError" class="error-message"></div>
+                <label for="people">Jumlah Orang</label>
+                <select id="people" required>
+                    <option value="">Pilih jumlah</option>
+                    <option value="1">1 orang</option>
+                    <option value="2">2 orang</option>
+                    <option value="3">3 orang</option>
+                    <option value="4">4 orang</option>
+                    <option value="5">5 orang</option>
+                    <option value="6">6+ orang</option>
+                </select>
+                <div id="peopleError" class="error-message"></div>
+                <label for="message">Pesan Tambahan (Opsional)</label>
+                <textarea rows="4" id="message"></textarea>
+                <div id="messageError" class="error-message"></div>
+                <button type="submit" class="btn-submit">Kirim Reservasi</button>
+                <div id="successMessage" class="success-message"></div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer-bottom">
+        <div class="footer-grid">
+            <div>
+                <h4>Jam Operasional</h4>
+                <p>Senin–Minggu: 11:00–21:00</p>
+            </div>
+            <div>
+                <h4>Sosial Media</h4>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/carivon_caffe" target="_blank">
+                        <img src="https://cdn-icons-png.flaticon.com/128/2111/2111463.png" alt="Instagram" class="social-logo">
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Kontak</h4>
+                <p>cofferyan@gmail.com</p>
+                <p>(021) 123-4567</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Google Maps -->
+    <div class="footer-maps">
+        <iframe id="map-embed" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.309748892717!2d106.652!3d-6.215!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f43e%3A0x1b1a0b1a0b1a0b1a!2sTangerang%2C%20Banten!5e0!3m2!1sen!2sid!4v1700000000000" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+    <!-- WhatsApp Button replacing Chatbot -->
+    <a href="https://wa.me/62851234567" class="whatsapp-btn" target="_blank" title="Chat WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
